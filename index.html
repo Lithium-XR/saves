@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="robots" content="noindex">
+    <meta name="referrer" content="no-referrer">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+    <title>Lithium · Saves</title>
+    <style>
+        :root { color-scheme: dark; font: 16px/1.5 system-ui, sans-serif; color: #f1f2ee; background: #0a0e0f; }
+        body { margin: 0; padding: 24px; }
+        main { max-width: 30rem; margin: 5vh auto; }
+        header { font-weight: 750; font-size: 22px; border-bottom: 1px solid #344145; padding-bottom: 14px; }
+        span, a { color: #68e5ec; font-weight: 500; }
+        h1 { font-size: 24px; }
+        p { color: #c0c8c8; overflow-wrap: anywhere; }
+        select, button { font: inherit; width: 100%; margin-bottom: 14px; padding: 10px; border-radius: 4px; }
+        button { background: #68e5ec; color: #08191a; border: none; cursor: pointer; font-weight: 650; }
+        button:disabled { opacity: .55; }
+    </style>
+</head>
+<body>
+    <main>
+        <header>Lithium<span>@WASM</span></header>
+        <h1 id="title">Saves and settings</h1>
+        <p id="info"></p>
+        <select hidden aria-labelledby="title"></select>
+        <button type="button" hidden></button>
+        <p role="status"></p>
+        <a href="https://play.lithiumengine.org/" rel="noopener">play.lithiumengine.org</a>
+    </main>
+    <script type="module" src="saves.js"></script>
+</body>
+</html>
